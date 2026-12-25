@@ -1,0 +1,8 @@
+# Локальные файлы, создаваемые при запуске скрипта
+steam-cdn-hosts.log
+last-run.txt
+hosts.backup.bak
+
+# Системный мусор
+Thumbs.db
+desktop.ini
